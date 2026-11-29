@@ -6,8 +6,6 @@
 [![Architecture](https://img.shields.io/badge/Design-OOP%20Polymorphism%20%26%20Encapsulation-green.svg)]()
 [![CRUD](https://img.shields.io/badge/Features-Complete%20CRUD%20Operations-orange.svg)]()
 
-> **Course:** CSC 2210 - Object Oriented Programming 2  
-> **Topic:** Lab 06 & Lab 10: OOP Behind GUI, Inheritance, DataGridView & SQL Server Integration
 
 A robust, enterprise-grade desktop **Inventory Management System** built with **C# Windows Forms** and **Microsoft SQL Server (ADO.NET)**. Designed strictly following Object-Oriented Programming (OOP) design patterns, this application demonstrates separation of business logic from GUI, runtime polymorphism, encapsulation with validation, generic data binding, and persistent relational database storage with full CRUD capabilities.
 
@@ -171,48 +169,3 @@ InventoryOOP/
 ```
 
 ---
-
-## 🚀 How to Open and Run in Visual Studio
-
-### Prerequisites
-- [Visual Studio 2022 / 2026](https://visualstudio.microsoft.com/) with **.NET Desktop Development** workload installed.
-- [.NET 8.0 SDK](https://dotnet.microsoft.com/download/dotnet/8.0).
-- **Microsoft SQL Server** (LocalDB, SQL Express, or Default MSSQL instance).
-
-### Execution Steps
-1. **Clone or Download Repository**:
-   ```bash
-   git clone <your-repository-url>
-   ```
-2. **Open Solution**:
-   - Double-click `InventoryOOP.sln` to open it directly in Visual Studio.
-3. **Database Connection Setup**:
-   - If using Visual Studio's default LocalDB, the application automatically connects to `(localdb)\MSSQLLocalDB` and creates the `Products` table on launch!
-   - If using SQL Server Express or Localhost, verify the connection string in [`App.config`](App.config):
-     ```xml
-     <connectionStrings>
-       <add name="InventoryDbConn" 
-            connectionString="Server=localhost;Database=InventoryDB;Integrated Security=True;TrustServerCertificate=True;" 
-            providerName="System.Data.SqlClient" />
-     </connectionStrings>
-     ```
-4. **Run**:
-   - Press **`F5`** or click the **Start** button in Visual Studio.
-
----
-
-## 📝 Viva Questions & Answers (Lab Rubric Defense)
-
-1. **Why is `Product` declared abstract? What error occurs if you write `new Product(...)`?**
-   - **Answer:** `Product` represents an abstract concept; in our inventory domain, every physical item must be either a `GeneralProduct` or a `PerishableProduct`. Instantiating `new Product(...)` results in compilation error **CS0144**: *"Cannot create an instance of the abstract type or interface 'Product'"*.
-2. **What is the difference between `virtual` and `abstract` members?**
-   - **Answer:** An `abstract` member provides only a signature and **must** be implemented by derived non-abstract classes. A `virtual` member provides a default base implementation that derived classes **may** optionally override.
-3. **What does `DataBoundItem` return when clicking a DataGridView row?**
-   - **Answer:** It returns a reference to the actual underlying business object bound to that row (in this case, casting to `(Product)dgvProducts.Rows[e.RowIndex].DataBoundItem`).
-4. **Why use `BindingList<T>` instead of `List<T>` for the DataGridView?**
-   - **Answer:** `BindingList<T>` implements the `IBindingList` interface, which fires `ListChanged` events when objects are added, modified, or deleted, automatically synchronizing the GUI grid without requiring manual rebinding.
-
----
-
-## 📄 License & Attribution
-Developed for academic coursework in **CSC 2210: Object Oriented Programming 2**. Open for educational and reference purposes.
