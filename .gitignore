@@ -1,0 +1,16 @@
+## Build & Binary Folders
+bin/
+obj/
+
+## Visual Studio Cache & Temporary Files
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## OS Generated Files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
