@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <title>Inventory Management System - Video Demonstration Speech</title>
+    <style>
+        @page {
+            size: A4;
+            margin: 14mm 16mm;
+        }
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            color: #1e293b;
+            line-height: 1.5;
+            font-size: 13px;
+            margin: 0;
+            padding: 0;
+        }
+        .header {
+            border-bottom: 2px solid #2563eb;
+            padding-bottom: 8px;
+            margin-bottom: 14px;
+        }
+        .header h1 {
+            color: #1e3a8a;
+            font-size: 20px;
+            margin: 0 0 4px 0;
+        }
+        .header p {
+            color: #64748b;
+            font-size: 12px;
+            margin: 0;
+        }
+        .badge-bar {
+            margin: 8px 0;
+        }
+        .badge {
+            display: inline-block;
+            background: #e0f2fe;
+            color: #0369a1;
+            font-size: 11px;
+            font-weight: bold;
+            padding: 2px 8px;
+            border-radius: 4px;
+            margin-right: 6px;
+        }
+        .section {
+            margin-bottom: 14px;
+            page-break-inside: avoid;
+        }
+        .section-title {
+            background: #f1f5f9;
+            border-left: 4px solid #2563eb;
+            padding: 5px 10px;
+            font-size: 14px;
+            font-weight: bold;
+            color: #0f172a;
+            margin-bottom: 8px;
+        }
+        .time-tag {
+            float: right;
+            color: #2563eb;
+            font-size: 11px;
+            font-weight: normal;
+        }
+        .action-box {
+            background: #fefce8;
+            border: 1px dashed #ca8a04;
+            padding: 6px 10px;
+            border-radius: 4px;
+            font-size: 11.5px;
+            color: #854d0e;
+            margin-bottom: 6px;
+        }
+        .speech-box {
+            background: #ffffff;
+            border: 1px solid #e2e8f0;
+            border-left: 3px solid #10b981;
+            padding: 8px 12px;
+            border-radius: 4px;
+            font-size: 12.5px;
+            color: #1e293b;
+        }
+        .speech-box p {
+            margin: 0 0 6px 0;
+        }
+        .speech-box p:last-child {
+            margin-bottom: 0;
+        }
+        ul {
+            margin: 4px 0 6px 20px;
+            padding: 0;
+        }
+        li {
+            margin-bottom: 3px;
+        }
+        .highlight {
+            font-weight: bold;
+            color: #0f766e;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 11.5px;
+            margin: 6px 0;
+        }
+        th, td {
+            border: 1px solid #cbd5e1;
+            padding: 4px 8px;
+            text-align: left;
+        }
+        th {
+            background: #f8fafc;
+            color: #334155;
+        }
+        .footer {
+            margin-top: 15px;
+            border-top: 1px solid #cbd5e1;
+            padding-top: 6px;
+            font-size: 11px;
+            color: #94a3b8;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <h1>🎙️ Project Demonstration Speech Script</h1>
+        <p><strong>Project:</strong> Smart Inventory Management System | <strong>Course:</strong> CSC 2210 - OOP 2</p>
+        <div class="badge-bar">
+            <span class="badge">Duration: 3 - 4 Minutes</span>
+            <span class="badge">Visual Studio .NET 8</span>
+            <span class="badge">SQL Server ADO.NET</span>
+            <span class="badge">Complete CRUD</span>
+        </div>
+    </div>
+
+    <!-- Part 1: Intro -->
+    <div class="section">
+        <div class="section-title">
+            Part 1: Introduction & Overview
+            <span class="time-tag">⏱️ 0:00 - 0:30 (30s)</span>
+        </div>
+        <div class="action-box">
+            🎬 <strong>Screen Action:</strong> Visual Studio ওপেন রাখুন এবং Solution Explorer প্রদর্শন করুন।
+        </div>
+        <div class="speech-box">
+            <p>“Hello Sir, Welcome to the project demonstration of our <strong>Smart Inventory Management System</strong>. This project is developed using <strong>C# Windows Forms (.NET 8)</strong> with <strong>Microsoft SQL Server</strong> as the relational database backend.”</p>
+            <p>“The main objective of this lab project is to implement a robust, layered architecture where business rules and data models are strictly separated from the GUI, strictly following core <strong>Object-Oriented Programming (OOP)</strong> principles and complete <strong>CRUD</strong> functionality.”</p>
+        </div>
+    </div>
+
+    <!-- Part 2: Visual Studio Classes -->
+    <div class="section">
+        <div class="section-title">
+            Part 2: Visual Studio Architecture & Classes (OOP Core)
+            <span class="time-tag">⏱️ 0:30 - 1:30 (60s)</span>
+        </div>
+        <div class="action-box">
+            🎬 <strong>Screen Action:</strong> Solution Explorer-এ ক্লাসগুলো এক এক করে সিলেক্ট করে দেখান।
+        </div>
+        <div class="speech-box">
+            <p>“Let's examine the class structure in Visual Studio. We have organized the project into modular classes:”</p>
+            <ul>
+                <li><span class="highlight">1. Product.cs (Abstract Base Class):</span> It represents the core product model. It achieves <strong>Encapsulation</strong> through private fields (name, price, quantity) with validated property setters that reject negative or zero values. It enforces <strong>Abstraction</strong> via the <code>public abstract string Type { get; }</code> property.</li>
+                <li><span class="highlight">2. GeneralProduct.cs & PerishableProduct.cs (Inheritance & Polymorphism):</span> Both classes inherit from <code>Product</code>. <code>PerishableProduct</code> adds an <code>ExpiryDate</code> property and demonstrates <strong>Polymorphism</strong> by overriding <code>FinalPrice</code> (applying a 20% discount if 3 days or less remain before expiry) and overriding <code>StockStatus</code> (dynamically flagging 'Expired').</li>
+                <li><span class="highlight">3. Inventory.cs (In-Memory Collection):</span> Manages an internal <code>BindingList&lt;Product&gt;</code> that automatically synchronizes with the GUI DataGridView.</li>
+                <li><span class="highlight">4. InventoryDb.cs (Data Access Layer):</span> Implements the complete ADO.NET CRUD operations communicating with SQL Server.</li>
+                <li><span class="highlight">5. InventoryForm.cs:</span> The Presentation Layer providing an interactive user interface with full CRUD controls, LINQ search, and custom stock status management.”</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Part 3: Database & Schema -->
+    <div class="section">
+        <div class="section-title">
+            Part 3: SQL Server Database & Relational Schema
+            <span class="time-tag">⏱️ 1:30 - 2:15 (45s)</span>
+        </div>
+        <div class="action-box">
+            🎬 <strong>Screen Action:</strong> SQL Server Management Studio (SSMS) অথবা <code>schema.sql</code> ফাইলটি ওপেন করে টেবিল স্ট্রাকচার দেখান।
+        </div>
+        <div class="speech-box">
+            <p>“Now, moving to the database side: our relational database is named <strong>InventoryDB</strong>. It contains the core table named <strong>Products</strong> defined in <code>schema.sql</code>.”</p>
+            <table>
+                <tr>
+                    <th>Column Name</th>
+                    <th>Data Type</th>
+                    <th>Constraints & Purpose</th>
+                </tr>
+                <tr>
+                    <td><strong>Id</strong></td>
+                    <td>NVARCHAR(50)</td>
+                    <td><strong>Primary Key</strong> (Normalized as P01, P02, P03...)</td>
+                </tr>
+                <tr>
+                    <td><strong>Name</strong></td>
+                    <td>NVARCHAR(100)</td>
+                    <td>Product Name / Title (NOT NULL)</td>
+                </tr>
+                <tr>
+                    <td><strong>Price</strong></td>
+                    <td>DECIMAL(18,2)</td>
+                    <td>Check Constraint: Price &gt; 0</td>
+                </tr>
+                <tr>
+                    <td><strong>Quantity</strong></td>
+                    <td>INT</td>
+                    <td>Check Constraint: Quantity &gt;= 0</td>
+                </tr>
+                <tr>
+                    <td><strong>Type</strong></td>
+                    <td>NVARCHAR(50)</td>
+                    <td>'General' or 'Perishable'</td>
+                </tr>
+                <tr>
+                    <td><strong>ExpiryDate</strong></td>
+                    <td>DATETIME NULL</td>
+                    <td>Used for perishable goods expiry tracking</td>
+                </tr>
+                <tr>
+                    <td><strong>StockStatus</strong></td>
+                    <td>NVARCHAR(50) NULL</td>
+                    <td>'In Stock', 'Low Stock', 'Out of Stock', 'Expired'</td>
+                </tr>
+            </table>
+            <p>“The database maintains data integrity with strict primary keys and check constraints.”</p>
+        </div>
+    </div>
+
+    <!-- Part 4: Database Connection -->
+    <div class="section">
+        <div class="section-title">
+            Part 4: Database Connection Architecture (ADO.NET)
+            <span class="time-tag">⏱️ 2:15 - 2:45 (30s)</span>
+        </div>
+        <div class="action-box">
+            🎬 <strong>Screen Action:</strong> <code>App.config</code> ফাইল এবং <code>InventoryDb.cs</code> এর মেথডগুলো দেখান।
+        </div>
+        <div class="speech-box">
+            <p>“To establish communication between C# and SQL Server, we used standard <strong>ADO.NET</strong>:”</p>
+            <ul>
+                <li><strong>Connection String Configuration:</strong> Centralized in <code>App.config</code> under <code>&lt;connectionStrings&gt;</code>, allowing seamless switching between LocalDB, localhost, and SQLEXPRESS.</li>
+                <li><strong>Smart Probing & Auto-Setup:</strong> <code>InventoryDb.cs</code> automatically checks the connection on startup, creates the <code>Products</code> table if not present, and seeds initial data.</li>
+                <li><strong>Security with Parameterized Queries:</strong> All SQL statements (<code>INSERT</code>, <code>UPDATE</code>, <code>DELETE</code>, <code>SELECT</code>) use <code>SqlCommand.Parameters.AddWithValue()</code>, preventing any possibility of <strong>SQL Injection</strong> attacks.</li>
+                <li><strong>Resilient In-Memory Fallback:</strong> If the database is offline, the app alerts the user and smoothly runs in in-memory mode without crashing.”</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Part 5: Live UI Demonstration -->
+    <div class="section">
+        <div class="section-title">
+            Part 5: Live Application Demonstration (CRUD in Action)
+            <span class="time-tag">⏱️ 2:45 - 3:45 (60s)</span>
+        </div>
+        <div class="action-box">
+            🎬 <strong>Screen Action:</strong> Visual Studio-তে <strong>F5</strong> চেপে অ্যাপটি রান করুন এবং লাইভ অপারেশনগুলো করে দেখান।
+        </div>
+        <div class="speech-box">
+            <p>“Now let's run the application live (Press F5):”</p>
+            <ul>
+                <li><strong>1. Connected State & Read:</strong> Look at the title bar: it shows <code>[SQL Connected: ServerName -> InventoryDB]</code>. The DataGridView loads products (P01, P02, P03, P04) with unit prices formatted as <code>N2</code> and color-coded stock statuses (Green for In Stock).</li>
+                <li><strong>2. Create (Add):</strong> Notice the ID box automatically suggests the next available ID: <strong>P05</strong>. Let's add a perishable product: 'Farm Fresh Eggs', Price: 150, Qty: 8, Type: Perishable, Expiry Date. We can select <strong>'Low Stock'</strong> from the Stock Status dropdown and click <strong>Add</strong>. It immediately saves to SQL Server and updates the grid.</li>
+                <li><strong>3. Update:</strong> Click any row—for example P03. Notice the Product ID is locked (ReadOnly) to protect the key. We can change the price or choose a different Stock Status from the dropdown and click <strong>Update</strong>.</li>
+                <li><strong>4. Live Search:</strong> Type 'milk' in the search box—LINQ instantly filters matching rows without querying or altering database state.</li>
+                <li><strong>5. Delete:</strong> Select a row, click <strong>Delete</strong>. A confirmation dialog appears. Clicking 'Yes' removes it from both SQL Server and the DataGridView.</li>
+                <li><strong>6. Verification:</strong> If we close the app and restart it, all our changes persist permanently in SQL Server.”</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Part 6: Conclusion -->
+    <div class="section">
+        <div class="section-title">
+            Part 6: Conclusion
+            <span class="time-tag">⏱️ 3:45 - 4:00 (15s)</span>
+        </div>
+        <div class="speech-box">
+            <p>“In summary, this project cleanly satisfies all requirements of Lab 06 and Lab 10: pure OOP architecture with Encapsulation, Abstraction, Inheritance, and Polymorphism, combined with a production-ready SQL Server database and full CRUD operations. Thank you, Sir!”</p>
+        </div>
+    </div>
+
+    <div class="footer">
+        Generated for CSC 2210 Object Oriented Programming 2 | InventoryOOP Project
+    </div>
+
+</body>
+</html>
