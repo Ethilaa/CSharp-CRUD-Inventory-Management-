@@ -6,7 +6,7 @@
     <Nullable>disable</Nullable>
     <UseWindowsForms>true</UseWindowsForms>
     <ImplicitUsings>enable</ImplicitUsings>
-    <RootNamespace>InventoryOOP</RootNamespace>
+    <RootNamespace>InventoryOOP2</RootNamespace>
     <NoWarn>CS0618;NU1900</NoWarn>
   </PropertyGroup>
 

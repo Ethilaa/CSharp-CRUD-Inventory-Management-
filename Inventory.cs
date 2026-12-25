@@ -2,7 +2,7 @@ using System;
 using System.ComponentModel;
 using System.Linq;
 
-namespace InventoryOOP
+namespace InventoryOOP2
 {
     public class Inventory
     {

@@ -1,5 +1,5 @@
 -- ============================================================================
--- Database Schema: Inventory Management System (InventoryOOP)
+-- Database Schema: Inventory Management System (InventoryOOP2)
 -- Course: CSC 2210 - Object Oriented Programming 2
 -- Platform: Microsoft SQL Server / LocalDB / SQL Server Express
 -- ============================================================================

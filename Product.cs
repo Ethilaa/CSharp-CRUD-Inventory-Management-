@@ -1,7 +1,7 @@
 using System;
 using System.ComponentModel;
 
-namespace InventoryOOP
+namespace InventoryOOP2
 {
     public abstract class Product
     {

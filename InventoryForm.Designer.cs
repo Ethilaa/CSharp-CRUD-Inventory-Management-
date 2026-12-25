@@ -1,4 +1,4 @@
-namespace InventoryOOP
+ namespace InventoryOOP2
 {
     partial class InventoryForm
     {
@@ -381,7 +381,7 @@ namespace InventoryOOP
             MinimumSize = new Size(950, 510);
             Name = "InventoryForm";
             StartPosition = FormStartPosition.CenterScreen;
-            Text = "Inventory Manager";
+            Text = "  ";
             Load += InventoryForm_Load;
             ((System.ComponentModel.ISupportInitialize)productBindingSource).EndInit();
             grpProduct.ResumeLayout(false);

@@ -1,13 +1,13 @@
-# 📦 Smart Inventory Management System (OOP & SQL Server CRUD)
+# 📦 Smart Inventory Management System (OOP2 & SQL Server CRUD)
 
 [![C#](https://img.shields.io/badge/Language-C%23-blue.svg)](https://docs.microsoft.com/en-us/dotnet/csharp/)
 [![Framework](https://img.shields.io/badge/Framework-.NET%208.0%20WinForms-purple.svg)](https://dotnet.microsoft.com/)
 [![Database](https://img.shields.io/badge/Database-Microsoft%20SQL%20Server-red.svg)](https://www.microsoft.com/en-us/sql-server)
-[![Architecture](https://img.shields.io/badge/Design-OOP%20Polymorphism%20%26%20Encapsulation-green.svg)]()
+[![Architecture](https://img.shields.io/badge/Design-OOP2%20Polymorphism%20%26%20Encapsulation-green.svg)]()
 [![CRUD](https://img.shields.io/badge/Features-Complete%20CRUD%20Operations-orange.svg)]()
 
 
-A robust, enterprise-grade desktop **Inventory Management System** built with **C# Windows Forms** and **Microsoft SQL Server (ADO.NET)**. Designed strictly following Object-Oriented Programming (OOP) design patterns, this application demonstrates separation of business logic from GUI, runtime polymorphism, encapsulation with validation, generic data binding, and persistent relational database storage with full CRUD capabilities.
+A robust, enterprise-grade desktop **Inventory Management System** built with **C# Windows Forms** and **Microsoft SQL Server (ADO.NET)**. Designed strictly following Object-Oriented Programming (OOP2) design patterns, this application demonstrates separation of business logic from GUI, runtime polymorphism, encapsulation with validation, generic data binding, and persistent relational database storage with full CRUD capabilities.
 
 ---
 
@@ -51,7 +51,7 @@ As the user types into the Search box, products matching the ID or Name are inst
 
 ---
 
-## 🧬 Object-Oriented Programming (OOP) Architecture
+## 🧬 Object-Oriented Programming (OOP2) Architecture
 
 This project strictly follows the required academic and professional design principles:
 
@@ -144,10 +144,10 @@ CREATE TABLE Products (
 ## 📂 Project Directory Structure
 
 ```
-InventoryOOP/
+InventoryOOP2/
 │── .gitignore                   # Excludes build output (bin, obj, .vs)
-│── InventoryOOP.sln             # Visual Studio Solution File
-│── InventoryOOP.csproj          # Project configuration (.NET 8.0 Windows Forms)
+│── InventoryOOP2.sln             # Visual Studio Solution File
+│── InventoryOOP2.csproj          # Project configuration (.NET 8.0 Windows Forms)
 │── App.config                   # SQL Server Connection String Configuration
 │── schema.sql                   # Official Database Schema & DDL Script
 │── database.sql                 # SQL Server Database Script & Seed Data

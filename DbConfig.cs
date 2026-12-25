@@ -3,7 +3,7 @@ using System.IO;
 using System.Linq;
 using System.Xml.Linq;
 
-namespace InventoryOOP
+namespace InventoryOOP2
 {
     public static class DbConfig
     {
@@ -23,7 +23,7 @@ namespace InventoryOOP
                 string[] possibleConfigPaths = new[]
                 {
                     Path.Combine(baseDir, "App.config"),
-                    Path.Combine(baseDir, "InventoryOOP.dll.config"),
+                    Path.Combine(baseDir, "InventoryOOP2.dll.config"),
                     Path.Combine(baseDir, "..", "..", "..", "App.config")
                 };
 

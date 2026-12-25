@@ -3,7 +3,7 @@ using System.Collections.Generic;
 using System.Data;
 using System.Data.SqlClient;
 
-namespace InventoryOOP
+namespace InventoryOOP2
 {
     public class InventoryDb
     {

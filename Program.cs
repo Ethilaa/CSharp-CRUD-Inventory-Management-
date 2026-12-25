@@ -3,7 +3,7 @@ using System.IO;
 using System.Threading;
 using System.Windows.Forms;
 
-namespace InventoryOOP
+namespace InventoryOOP2
 {
     static class Program
     {

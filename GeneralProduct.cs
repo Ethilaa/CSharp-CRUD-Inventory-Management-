@@ -1,6 +1,6 @@
 using System;
 
-namespace InventoryOOP
+namespace InventoryOOP2
 {
     public class GeneralProduct : Product
     {

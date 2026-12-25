@@ -1,5 +1,5 @@
 -- =============================================
--- Database & Table Creation Script for InventoryOOP
+-- Database & Table Creation Script for InventoryOOP2
 -- Course: CSC 2210 Object Oriented Programming 2
 -- =============================================
 
